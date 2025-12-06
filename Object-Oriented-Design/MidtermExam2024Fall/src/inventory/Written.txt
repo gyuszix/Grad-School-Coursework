@@ -1,0 +1,4 @@
+Question B;
+I think In the diagram the BasicItem class should not have the main(String[]) method.
+Furthermore I don't see any attributes only methods in the diagram and there are no visibility
+symbols?

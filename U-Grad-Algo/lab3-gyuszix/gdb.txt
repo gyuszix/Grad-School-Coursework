@@ -1,0 +1,62 @@
+Note: breakpoint 1 also set at pc 0x4007b8.
+Breakpoint 2 at 0x4007b8: file awesomell.c, line 68.
+Starting program: /home/gyuszix/GitRepos/lab3-gyuszix/awesomell 
+
+Breakpoint 1, insertAtMiddle (head=0x602380, data=45) at awesomell.c:68
+68	    if (head == NULL || head->next == NULL) {
+$1 = (Node_t *) 0x602380
+$2 = {data = 80, next = 0x602360}
+73	    Node_t* slow = head;
+$3 = (Node_t *) 0x602380
+$4 = {data = 80, next = 0x602360}
+74	    Node_t* fast = head;
+$5 = (Node_t *) 0x7ffff7dd5cd0 <_dl_fini>
+$6 = -98693133
+$7 = (struct Node *) 0x5441554156415741
+$8 = (Node_t **) 0x7fffffffd6c0
+$9 = (Node_t **) 0x7fffffffd6c8
+$10 = (Node_t *) 0x602380
+$11 = (Node_t *) 0x7ffff7dd5cd0 <_dl_fini>
+#0  insertAtMiddle (head=0x602380, data=45) at awesomell.c:76
+#1  0x000000000040092e in main () at awesomell.c:104
+Note: breakpoint 1 also set at pc 0x4007b8.
+Breakpoint 2 at 0x4007b8: file awesomell.c, line 68.
+Starting program: /home/gyuszix/GitRepos/lab3-gyuszix/awesomell 
+
+Breakpoint 1, insertAtMiddle (head=0x602380, data=45) at awesomell.c:68
+68	    if (head == NULL || head->next == NULL) {
+73	    Node_t* slow = head;
+74	    Node_t* fast = head;
+$3 = 80
+$4 = -98693133
+75	    while (fast != NULL && fast->next != NULL && fast->next->next != NULL) {
+76	        slow = slow->next;
+A syntax error in expression, near `'.
+$5 = 80
+$6 = 80
+77	        fast = fast->next->next;
+$7 = 70
+$8 = 80
+75	    while (fast != NULL && fast->next != NULL && fast->next->next != NULL) {
+$9 = 70
+$10 = 60
+76	        slow = slow->next;
+77	        fast = fast->next->next;
+$11 = 60
+$12 = 60
+75	    while (fast != NULL && fast->next != NULL && fast->next->next != NULL) {
+76	        slow = slow->next;
+77	        fast = fast->next->next;
+75	    while (fast != NULL && fast->next != NULL && fast->next->next != NULL) {
+81	    Node_t* newNode = createNode(data);
+$13 = 50
+$14 = 20
+82	    newNode->next = slow->next;
+83	    slow->next = newNode;
+85	    return head;
+A syntax error in expression, near `'.
+$15 = 50
+$16 = 20
+86	}
+main () at awesomell.c:106
+106	    printf("Linked List: ");
